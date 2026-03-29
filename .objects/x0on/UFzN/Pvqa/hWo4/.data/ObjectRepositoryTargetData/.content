@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="HDZhP54ckUSTtwclJIvr6g" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" CVScreenId="fc7bcefe-f605-400c-af98-73ab6dfa88ad" CvType="AnyWordGroup" DesignTimeRectangle="33, 259, 153, 24" DesignTimeScaleFactor="1.25" ElementType="Text" FullSelectorArgument="&lt;uia automationid='TextBlock' cls='TextBlock' name='Save as' /&gt;" FuzzySelectorArgument="&lt;uia automationid='TextBlock' cls='TextBlock' role='text' matching:automationid='fuzzy' fuzzylevel:automationid='0.0' /&gt;" Guid="2af546d6-cb23-4cc1-95ff-d3943edb50b8" ScopeSelectorArgument="&lt;wnd app='notepad.exe' appid='Microsoft.WindowsNotepad_8wekyb3d8bbwe!App' title='Pop-upHost' /&gt;" SearchSteps="FuzzySelector, CV" SelectionStrategy="UIA" Version="V6" Visibility="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="fc7bcefe-f605-400c-af98-73ab6dfa88ad" CvTextArea="30, 262, 268, 19" CvTextArgument="Save as Ctrl+Shift+S" CvType="Text" DesignTimeRectangle="19, 254, 300, 35" FullSelectorArgument="&lt;uia cls='MenuFlyoutItem' name='Save as' /&gt;" FuzzySelectorArgument="&lt;uia cls='MenuFlyoutItem' name='Save as' role='menu item' automationid='' matching:name='fuzzy' fuzzylevel:name='0.0' matching:automationid='fuzzy' fuzzylevel:automationid='0.0' check:fulltext='Save as&amp;#x9;Ctrl+Shift+S' /&gt;" Guid="113d7de2-61f3-461d-968f-1fd4ea539929" SearchSteps="FuzzySelector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <TargetAnchorable.PointOffset>
+        <PointOffset />
+      </TargetAnchorable.PointOffset>
+      <imageRef attrName="InformativeScreenshot" originalValue="ac2f0c464eb11852916bb0028692b580.png" xmlns="">04Ok0r6kN6EWP4y7C1MsxBw</imageRef>
+    </TargetAnchorable>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

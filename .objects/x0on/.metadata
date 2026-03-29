@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Untitled - Notepad",
+  "Type": "App",
+  "Id": "x0onZQnk30Oa0FOyF7qe8w",
+  "Reference": "u7FxMaJOQ0yUtvg8D9SKsA/x0onZQnk30Oa0FOyF7qe8w",
+  "Created": "2026-03-29T13:21:41.8352588Z",
+  "Updated": "2026-03-29T13:21:41.8352588Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.8.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
